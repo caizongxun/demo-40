@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="clinic-birch">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Appointment — Bramble &amp; Birch Veterinary Clinic</title>
+  <meta name="description" content="Bramble &amp; Birch Veterinary Clinic in Portland — fear-free dog and cat care, transparent wellness cost estimator, symptom triage checker, and online appointment intake." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("bv_theme_v1");
+        if (t === "clinic-birch" || t === "oat-meadow" || t === "night-triage") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+  <div class="status-strip">
+    <div class="container status-strip-inner">
+      <span><span class="status-dot" aria-hidden="true"></span>Same-Day Urgent Triage: Open · Daily 07:30–19:00</span>
+      <span>2180 NW Savier St, Portland, OR · (503) 555-0194</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bramble &amp; Birch Veterinary Clinic">
+        <span class="brand-badge" aria-hidden="true">+</span>
+        <span class="brand-copy">
+          <span class="brand-name">Bramble &amp; Birch</span>
+          <span class="brand-sub">Veterinary Clinic · Portland</span>
+        </span>
+      </a>
+      
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html">Clinic Home</a>
+        <a href="care.html">Care &amp; Triage</a>
+        <a href="appointments.html" aria-current="page">Book &amp; Intake</a>
+      </nav>
+      <div class="header-controls">
+        <div class="theme-switcher" role="group" aria-label="Color Theme">
+          <button type="button" class="theme-btn" data-theme-option="clinic-birch" aria-pressed="true">Birch</button>
+          <button type="button" class="theme-btn" data-theme-option="oat-meadow" aria-pressed="false">Oat</button>
+          <button type="button" class="theme-btn" data-theme-option="night-triage" aria-pressed="false">Night</button>
+        </div>
+        <button type="button" id="mobile-menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      
+      <div class="mobile-nav-list">
+        <a href="index.html">Clinic Home <span>→</span></a>
+        <a href="care.html">Care &amp; Triage <span>→</span></a>
+        <a href="appointments.html" aria-current="page">Book &amp; Intake <span>→</span></a>
+      </div>
+      <div class="mobile-theme-row">
+        <span class="mobile-theme-label">Theme</span>
+        <div class="theme-switcher" role="group" aria-label="Mobile Color Theme">
+          <button type="button" class="theme-btn" data-theme-option="clinic-birch" aria-pressed="true">Birch</button>
+          <button type="button" class="theme-btn" data-theme-option="oat-meadow" aria-pressed="false">Oat</button>
+          <button type="button" class="theme-btn" data-theme-option="night-triage" aria-pressed="false">Night</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    
+    <section class="page-intro">
+      <div class="container">
+        <span class="pill-badge">Fear-Free Scheduling</span>
+        <h1 class="section-title" style="margin-top: 12px;">Book an Exam or Same-Day Triage Visit</h1>
+        <p class="section-desc" style="max-width: 64ch; margin-top: 8px;">
+          Choose your preferred clinic wing, veterinarian, and appointment time. Any care plan or triage guidance built on the Care &amp; Triage page transfers automatically below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-grid">
+          <aside class="panel-card">
+            <span class="pill-badge" style="margin-bottom: 14px;">Clinic Arrival Details</span>
+            <h2 class="wing-title" style="margin-bottom: 12px;">What to expect at 2180 NW Savier St</h2>
+            <div class="checklist-box">
+              <h3 class="checklist-title">Calm Check-In</h3>
+              <ul class="checklist-ul">
+                <li>Dedicated feline entrance on the north courtyard side</li>
+                <li>Complimentary parking behind the birch garden gate</li>
+                <li>Text-from-car check-in available for reactive dogs</li>
+                <li>Same-day lab results reviewed before you leave</li>
+              </ul>
+            </div>
+            <p class="section-desc">
+              <strong>Clinic Hours:</strong> Daily 07:30 – 19:00<br />
+              <strong>Direct Triage Desk:</strong> (503) 555-0194<br />
+              <strong>Email:</strong> care@bramblevet.example
+            </p>
+          </aside>
+
+          <div class="panel-card">
+            <div id="handoff-banner" class="handoff-banner" role="status">
+              <span id="handoff-banner-text">Loaded from Care &amp; Triage</span>
+              <button type="button" id="clear-draft-btn" class="toggle-btn">Reset Draft</button>
+            </div>
+
+            <form id="booking-form" novalidate>
+              <div class="control-group">
+                <span class="control-label">Select Preferred Time Slot</span>
+                <div class="slot-grid" role="group" aria-label="Appointment Time Slot">
+                  <button type="button" class="toggle-btn" data-time-slot="08:30" aria-pressed="false">08:30</button>
+                  <button type="button" class="toggle-btn" data-time-slot="10:15" aria-pressed="true">10:15</button>
+                  <button type="button" class="toggle-btn" data-time-slot="13:00" aria-pressed="false">13:00</button>
+                  <button type="button" class="toggle-btn" data-time-slot="15:30" aria-pressed="false">15:30</button>
+                  <button type="button" class="toggle-btn" data-time-slot="17:00" aria-pressed="false">17:00</button>
+                </div>
+                <input type="hidden" id="bk-slot" value="10:15" />
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="bk-guardian">Guardian Full Name</label>
+                  <input type="text" id="bk-guardian" placeholder="Daniela Brooks" required />
+                </div>
+                <div class="field">
+                  <label for="bk-email">Email Address</label>
+                  <input type="email" id="bk-email" placeholder="daniela@example.com" required />
+                </div>
+                <div class="field">
+                  <label for="bk-pet">Pet Name</label>
+                  <input type="text" id="bk-pet" placeholder="Juniper" required />
+                </div>
+                <div class="field">
+                  <label for="bk-species">Species</label>
+                  <select id="bk-species">
+                    <option value="Dog">Dog</option>
+                    <option value="Cat">Cat</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="bk-wing">Preferred Clinic Wing</label>
+                  <select id="bk-wing">
+                    <option value="Canine Wing">Canine Wing</option>
+                    <option value="Feline-Only Quiet Wing">Feline-Only Quiet Wing</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="bk-vet">Veterinarian</label>
+                  <select id="bk-vet">
+                    <option value="First Available DVM">First Available DVM</option>
+                    <option value="Dr. Claire Halvorsen, DVM">Dr. Claire Halvorsen, DVM</option>
+                    <option value="Dr. Samuel Park, DVM">Dr. Samuel Park, DVM</option>
+                  </select>
+                </div>
+                <div class="field field-full">
+                  <label for="bk-date">Preferred Date</label>
+                  <input type="date" id="bk-date" required />
+                </div>
+                <div class="field field-full">
+                  <label for="bk-reason">Care Plan, Triage Notes, or Reason for Visit</label>
+                  <textarea id="bk-reason">Annual Wellness Exam</textarea>
+                </div>
+              </div>
+
+              <div id="bk-error" class="form-error" role="alert"></div>
+
+              <div style="margin-top: 18px;">
+                <button type="submit" class="btn btn-primary">Confirm Appointment Request</button>
+              </div>
+            </form>
+
+            <div id="bk-confirm" class="confirmation-box" role="status" aria-live="polite">
+              <span class="pill-badge">Appointment Held</span>
+              <div id="bk-confirm-code" class="confirm-code">Appointment Reference: BV-4210</div>
+              <p id="bk-confirm-detail" class="section-desc" style="margin-bottom: 16px;"></p>
+              <button type="button" id="bk-reset-btn" class="btn btn-secondary">Book Another Pet</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Bramble &amp; Birch Veterinary Clinic</strong><br />
+        2180 NW Savier St, Portland, OR 97210 · care@bramblevet.example
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Clinic Home</a>
+        <a href="care.html">Care &amp; Triage</a>
+        <a href="appointments.html">Book &amp; Intake</a></div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

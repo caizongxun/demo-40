@@ -1,0 +1,65 @@
+/* Bramble & Birch Veterinary Clinic — Design Tokens & 3 Cross-Page Persistent Themes */
+
+:root,
+[data-theme="clinic-birch"] {
+  --bg: #F6F8F6;
+  --surface: #EAF0EC;
+  --card: #FFFFFF;
+  --ink: #162620;
+  --muted: #4A6158;
+  --border: #D2DFD7;
+  --accent: #1F6E58;
+  --accent-hover: #175544;
+  --accent-soft: #DCF0E9;
+  --accent-fg: #FFFFFF;
+  --amber: #C96A34;
+  --amber-soft: #FCECE2;
+  --danger: #B43838;
+  --danger-soft: #FDECEC;
+  --shadow: 0 12px 30px rgba(22, 38, 32, 0.06);
+  --shadow-sm: 0 4px 12px rgba(22, 38, 32, 0.05);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Fira Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+[data-theme="oat-meadow"] {
+  --bg: #FAF7F0;
+  --surface: #EFE9DC;
+  --card: #FFFFFF;
+  --ink: #27221B;
+  --muted: #5C5346;
+  --border: #DCD2C0;
+  --accent: #2B5D7C;
+  --accent-hover: #204861;
+  --accent-soft: #E0ECF4;
+  --accent-fg: #FFFFFF;
+  --amber: #B85A2A;
+  --amber-soft: #FAEAE0;
+  --danger: #A63333;
+  --danger-soft: #FCECEC;
+  --shadow: 0 12px 30px rgba(39, 34, 27, 0.06);
+  --shadow-sm: 0 4px 12px rgba(39, 34, 27, 0.05);
+}
+
+[data-theme="night-triage"] {
+  --bg: #111917;
+  --surface: #192421;
+  --card: #202E2A;
+  --ink: #ECF3EF;
+  --muted: #A6BCB3;
+  --border: #31453F;
+  --accent: #5AC2A3;
+  --accent-hover: #72D1B5;
+  --accent-soft: #1B3930;
+  --accent-fg: #111917;
+  --amber: #E6995C;
+  --amber-soft: #38271A;
+  --danger: #F08080;
+  --danger-soft: #3B1F22;
+  --shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.28);
+}

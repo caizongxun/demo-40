@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="clinic-birch">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Care &amp; Symptom Triage — Bramble &amp; Birch Veterinary Clinic</title>
+  <meta name="description" content="Bramble &amp; Birch Veterinary Clinic in Portland — fear-free dog and cat care, transparent wellness cost estimator, symptom triage checker, and online appointment intake." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("bv_theme_v1");
+        if (t === "clinic-birch" || t === "oat-meadow" || t === "night-triage") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+  <div class="status-strip">
+    <div class="container status-strip-inner">
+      <span><span class="status-dot" aria-hidden="true"></span>Same-Day Urgent Triage: Open · Daily 07:30–19:00</span>
+      <span>2180 NW Savier St, Portland, OR · (503) 555-0194</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bramble &amp; Birch Veterinary Clinic">
+        <span class="brand-badge" aria-hidden="true">+</span>
+        <span class="brand-copy">
+          <span class="brand-name">Bramble &amp; Birch</span>
+          <span class="brand-sub">Veterinary Clinic · Portland</span>
+        </span>
+      </a>
+      
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html">Clinic Home</a>
+        <a href="care.html" aria-current="page">Care &amp; Triage</a>
+        <a href="appointments.html">Book &amp; Intake</a>
+      </nav>
+      <div class="header-controls">
+        <div class="theme-switcher" role="group" aria-label="Color Theme">
+          <button type="button" class="theme-btn" data-theme-option="clinic-birch" aria-pressed="true">Birch</button>
+          <button type="button" class="theme-btn" data-theme-option="oat-meadow" aria-pressed="false">Oat</button>
+          <button type="button" class="theme-btn" data-theme-option="night-triage" aria-pressed="false">Night</button>
+        </div>
+        <button type="button" id="mobile-menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      
+      <div class="mobile-nav-list">
+        <a href="index.html">Clinic Home <span>→</span></a>
+        <a href="care.html" aria-current="page">Care &amp; Triage <span>→</span></a>
+        <a href="appointments.html">Book &amp; Intake <span>→</span></a>
+      </div>
+      <div class="mobile-theme-row">
+        <span class="mobile-theme-label">Theme</span>
+        <div class="theme-switcher" role="group" aria-label="Mobile Color Theme">
+          <button type="button" class="theme-btn" data-theme-option="clinic-birch" aria-pressed="true">Birch</button>
+          <button type="button" class="theme-btn" data-theme-option="oat-meadow" aria-pressed="false">Oat</button>
+          <button type="button" class="theme-btn" data-theme-option="night-triage" aria-pressed="false">Night</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    
+    <section class="page-intro">
+      <div class="container">
+        <span class="pill-badge">Transparent Care Planning</span>
+        <h1 class="section-title" style="margin-top: 12px;">Wellness Cost Estimator &amp; Symptom Triage</h1>
+        <p class="section-desc" style="max-width: 64ch; margin-top: 8px;">
+          Build a transparent visit estimate tailored to your pet's species, life stage, and weight—or check how urgently a symptom should be seen. Both tools carry directly into your appointment request.
+        </p>
+      </div>
+    </section>
+
+    <section id="estimator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill-badge">Tool 01 · Preventive Care</span>
+          <h2 class="section-title">Pet Wellness Plan &amp; Visit Cost Estimator</h2>
+          <p class="section-desc">
+            Adjust species, life stage, weight tier, and care modules for a live estimate and tailored preventive checklist.
+          </p>
+        </div>
+
+        <div id="wellness-estimator" class="tool-grid">
+          <div class="panel-card">
+            <div class="control-group">
+              <span class="control-label">1. Pet Species</span>
+              <div class="btn-row" role="group" aria-label="Pet Species">
+                <button type="button" class="toggle-btn" data-species-opt="Dog" aria-pressed="true">Dog</button>
+                <button type="button" class="toggle-btn" data-species-opt="Cat" aria-pressed="false">Cat</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">2. Life Stage</span>
+              <div class="btn-row" role="group" aria-label="Life Stage">
+                <button type="button" class="toggle-btn" data-stage-opt="Puppy / Kitten (<1 yr)" aria-pressed="false">Puppy / Kitten (&lt;1 yr)</button>
+                <button type="button" class="toggle-btn" data-stage-opt="Adult (1-7 yrs)" aria-pressed="true">Adult (1–7 yrs)</button>
+                <button type="button" class="toggle-btn" data-stage-opt="Senior (7+ yrs)" aria-pressed="false">Senior (7+ yrs)</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">3. Weight Tier</span>
+              <div class="btn-row" role="group" aria-label="Weight Tier">
+                <button type="button" class="toggle-btn" data-weight-opt="Small (<15 lb)" aria-pressed="false">Small (&lt;15 lb)</button>
+                <button type="button" class="toggle-btn" data-weight-opt="Medium (15-45 lb)" aria-pressed="true">Medium (15–45 lb)</button>
+                <button type="button" class="toggle-btn" data-weight-opt="Large (45+ lb)" aria-pressed="false">Large (45+ lb)</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">4. Visit Services &amp; Diagnostics</span>
+              <div class="module-list">
+                <label class="module-row">
+                  <span class="module-left">
+                    <input type="checkbox" checked data-care-cost="78" data-care-label="Comprehensive Physical Exam" data-scales-weight="false" />
+                    <span>Comprehensive 40-Min Physical Exam</span>
+                  </span>
+                  <span class="module-price">$78</span>
+                </label>
+                <label class="module-row">
+                  <span class="module-left">
+                    <input type="checkbox" checked data-care-cost="46" data-care-label="Core Vaccine Booster" data-scales-weight="false" />
+                    <span>Core Vaccine Booster</span>
+                  </span>
+                  <span class="module-price">$46</span>
+                </label>
+                <label class="module-row">
+                  <span class="module-left">
+                    <input type="checkbox" data-care-cost="115" data-care-label="In-House Blood Panel" data-scales-weight="false" />
+                    <span>20-Min In-House Blood &amp; Organ Panel</span>
+                  </span>
+                  <span class="module-price">$115</span>
+                </label>
+                <label class="module-row">
+                  <span class="module-left">
+                    <input type="checkbox" data-care-cost="265" data-care-label="Dental Cleaning & X-Rays" data-scales-weight="true" />
+                    <span>Dental Prophylaxis &amp; Full-Mouth X-Rays</span>
+                  </span>
+                  <span class="module-price">$265+</span>
+                </label>
+                <label class="module-row">
+                  <span class="module-left">
+                    <input type="checkbox" data-care-cost="55" data-care-label="Microchip & Registry" data-scales-weight="false" />
+                    <span>ISO Microchip &amp; Lifetime Registry</span>
+                  </span>
+                  <span class="module-price">$55</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card" aria-live="polite">
+            <span class="pill-badge">Live Visit Estimate</span>
+            <div class="kpi-row">
+              <div class="kpi-box">
+                <span class="kpi-lbl">Estimated Visit Total</span>
+                <span id="est-total" class="kpi-val">$124</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-lbl">Recommended Cadence</span>
+                <span id="est-cadence" class="kpi-val">Every 12 Months</span>
+              </div>
+            </div>
+            <p id="est-summary" class="section-desc" style="margin-bottom: 18px;">
+              Dog · Adult (1-7 yrs) · Medium (15-45 lb) — Includes 2 selected care items.
+            </p>
+
+            <div class="checklist-box">
+              <h3 class="checklist-title">Tailored Care Protocol</h3>
+              <ul id="est-checklist" class="checklist-ul">
+                <li>Canine Wing exam with warm fleece mat &amp; fear-free treat station</li>
+              </ul>
+            </div>
+
+            <button type="button" id="est-carry-btn" class="btn btn-primary" style="width: 100%;">
+              Carry Care Plan to Booking →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="triage" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill-badge">Tool 02 · Symptom Guidance</span>
+          <h2 class="section-title">Quick Symptom Triage Checker</h2>
+          <p class="section-desc">
+            Unsure whether to book a routine exam or request a same-day urgent slot? Select what you are seeing at home for immediate guidance.
+          </p>
+        </div>
+
+        <div id="symptom-triage" class="tool-grid">
+          <div class="panel-card">
+            <div class="control-group">
+              <span class="control-label">1. Species</span>
+              <div class="btn-row" role="group" aria-label="Triage Species">
+                <button type="button" class="toggle-btn" data-triage-species="Dog" aria-pressed="true">Dog</button>
+                <button type="button" class="toggle-btn" data-triage-species="Cat" aria-pressed="false">Cat</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">2. Primary Symptom</span>
+              <div class="btn-row" role="group" aria-label="Primary Symptom">
+                <button type="button" class="toggle-btn" data-triage-symptom="appetite" aria-pressed="true">Appetite / Upset Stomach</button>
+                <button type="button" class="toggle-btn" data-triage-symptom="mobility" aria-pressed="false">Limping / Mobility</button>
+                <button type="button" class="toggle-btn" data-triage-symptom="skin" aria-pressed="false">Skin / Ears / Itching</button>
+                <button type="button" class="toggle-btn" data-triage-symptom="breathing" aria-pressed="false">Labored Breathing / Collapse</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">3. How Long Has This Lasted?</span>
+              <div class="btn-row" role="group" aria-label="Symptom Duration">
+                <button type="button" class="toggle-btn" data-triage-duration="recent" aria-pressed="true">Just Started (&lt;12 hrs)</button>
+                <button type="button" class="toggle-btn" data-triage-duration="day" aria-pressed="false">24–48 Hours</button>
+                <button type="button" class="toggle-btn" data-triage-duration="days" aria-pressed="false">3+ Days</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card" aria-live="polite">
+            <span id="triage-badge" class="urgency-badge urgency-routine">Routine Wellness Visit</span>
+            <h3 id="triage-title" class="wing-title" style="margin-bottom: 8px;">Schedule a standard exam within 3–5 days</h3>
+            <p id="triage-desc" class="section-desc" style="margin-bottom: 18px;">
+              Symptoms appear mild and stable. Monitor appetite, hydration, and energy while preparing for a calm clinic visit.
+            </p>
+            <div class="checklist-box">
+              <h4 class="checklist-title">At-Home Prep Checklist</h4>
+              <ul id="triage-prep" class="checklist-ul">
+                <li>Note any recent diet, treat, or environment changes</li>
+              </ul>
+            </div>
+            <button type="button" id="triage-book-btn" class="btn btn-primary" style="width: 100%;">
+              Book Recommended Visit →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Bramble &amp; Birch Veterinary Clinic</strong><br />
+        2180 NW Savier St, Portland, OR 97210 · care@bramblevet.example
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Clinic Home</a>
+        <a href="care.html">Care &amp; Triage</a>
+        <a href="appointments.html">Book &amp; Intake</a></div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
